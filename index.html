@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Page</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+     <nav>
+    <div class="brand">
+      <img src="/img/blood-donation-svgrepo-com.svg" alt="Foundation Icon">
+      <span class="name">Ireact Foundation</span>
+    </div>
+    <div class="slogan">“Together for a healthier tomorrow”</div>
+  </nav>
+
+      <div class="guideline">
+            <h1 class="para-2">Join Our Care Community</h1>
+           <p class="para-1">Create your account to access personalized thalassemia care</p>
+      </div>
+
+       <div class="signup-wrap">
+    <h1>Signup</h1>
+    <form action="#" class="login-form" novalidate>
+      <div class="user-type">
+        <button type="button" id="patientBtn" class="active">Patient</button>
+        <button type="button" id="donorBtn">Donor</button>
+        <button type="button" id="exchangeBtn">Exchange Member</button>
+      </div>
+
+      <p class="role-id">I am Patient</p>
+
+      <label for="Name">Name</label>
+      <div class="input-icon">
+        <input type="text" id="name" required>
+      </div>
+
+      <label for="Email">Email</label>
+      <div class="input-icon">
+        <img src="img/person-solid.svg" alt="User icon" />
+        <input
+          id="email"
+          type="email"
+          name="email"
+          placeholder="hamza123@gmail.com"
+          required
+        />
+      </div>
+
+      <Label for="Password">Password</Label>
+      <div class="input-icon">
+        <img
+          id="password-img"
+          src="img/lock-solid.svg"
+          alt="Toggle password"
+        />
+        <input
+          id="password"
+          type="password"
+          name="password"
+          placeholder="Password"
+          required
+        />
+      </div>
+       <Label for="confirm Password">Confirm Password</Label>
+      <div class="input-icon">
+        <img
+          id="confirmpassword-img"
+          src="img/lock-solid.svg"
+          alt="Toggle password"
+        />
+        <input
+          id="confirmpassword"
+          type="password"
+          name="password"
+          placeholder="confirm Password"
+          required
+        />
+      </div>
+
+      <button id="signup-btn" type="submit">Signup</button>
+      <p class="signup-link">
+        you have an account?
+        <a href="#">login</a>
+        
+      </p>
+    </form>
+  </div>
+
+  <script src="../Login_Page/script.js"></script>
+
+</body>
+</html>
+
+    <script src="/script.js"></script>
+</body>
+</html>
